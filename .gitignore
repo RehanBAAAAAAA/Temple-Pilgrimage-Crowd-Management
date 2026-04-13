@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# ── Environment Variables ────────────────────────────────
+# NEVER commit .env files — they contain secrets!
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+# ✅ .env.example files ARE committed (they contain no secrets)
+
+# ── Logs ────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# ── Coverage / Test Output ───────────────────────────────
+coverage/
+*.lcov
+.nyc_output/
+
+# ── Runtime ──────────────────────────────────────────────
+*.pid
+*.pid.lock
+
+# ── Build Output ─────────────────────────────────────────
+frontend/.next/
+frontend/out/
+dist/
+build/
+
+# ── Docker volumes (local data — not for git) ────────────
+docker-data/
+mongo-data/
+redis-data/
+
+# ── OS ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Editor ───────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Uploads (user-generated content) ─────────────────────
+uploads/
+backups/
+
+# ── Temporary / debug files ───────────────────────────────
+debug_auth_flow.js
+verify_qr_flow.js
+frontend/lint_report.txt
+*.txt.bak
+newuser@*.txt
